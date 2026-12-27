@@ -1,0 +1,19 @@
+# Lightweight TeX Live image used to compile the LaTeX report.
+FROM ubuntu:22.04
+
+ARG APT_MIRROR=mirrors.tuna.tsinghua.edu.cn
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN sed -i "s@http://archive.ubuntu.com/ubuntu@http://${APT_MIRROR}/ubuntu@g; \
+            s@http://security.ubuntu.com/ubuntu@http://${APT_MIRROR}/ubuntu@g" \
+        /etc/apt/sources.list \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends \
+        texlive-latex-base texlive-latex-recommended texlive-latex-extra \
+        texlive-fonts-recommended texlive-science latexmk poppler-utils \
+        texlive-xetex texlive-lang-chinese fonts-noto-cjk fonts-texgyre \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace
+CMD ["/bin/bash"]

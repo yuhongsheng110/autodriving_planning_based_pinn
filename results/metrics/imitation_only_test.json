@@ -1,0 +1,191 @@
+{
+  "name": "imitation_only",
+  "args": {
+    "name": "imitation_only",
+    "epochs": 18,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "seed": 42,
+    "no_physics": true,
+    "max_train": 0,
+    "val_eval_n": 512,
+    "patience": 3,
+    "weights_json": "",
+    "resume": ""
+  },
+  "weights": {
+    "pos": 1.0,
+    "kin_xy": 0.0,
+    "kin_psi": 0.0,
+    "kin_v": 0.0,
+    "jerk_smooth": 0.0,
+    "jerk_hinge": 0.0,
+    "alat_smooth": 0.0,
+    "alat_hinge": 0.0,
+    "lim_a": 0.0,
+    "lim_v": 0.0,
+    "lim_delta": 0.0,
+    "road_hinge": 0.0,
+    "road_margin": 0.0,
+    "coll": 0.0
+  },
+  "n_params": 1636710,
+  "best_epoch": 4,
+  "best_val_ade": 0.6349189877510071,
+  "test": {
+    "ade": 0.7016240954399109,
+    "fde": 1.7487950325012207,
+    "miss_rate": 0.27390626072883606,
+    "collision_rate": 0.21718749403953552,
+    "near_collision_rate": 0.29875001311302185,
+    "offroad_rate": 0.046406250447034836,
+    "mean_min_sdf": 0.920901358127594,
+    "kin_rms": 6.269855499267578,
+    "jerk_mean": 0.02144458331167698,
+    "jerk_viol_rate": 0.0,
+    "alat_viol_rate": 0.7065728902816772,
+    "alat_p95": 35.78315734863281,
+    "acc_viol_rate": 0.0,
+    "vel_viol_rate": 0.015109374187886715,
+    "delta_viol_rate": 0.009750000201165676
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_terms": {
+        "pos": 1.3838194438389368
+      },
+      "val": {
+        "ade": 1.35045325756073,
+        "fde": 2.9425084590911865,
+        "miss_rate": 0.6875,
+        "collision_rate": 0.181640625,
+        "near_collision_rate": 0.248046875,
+        "offroad_rate": 0.05078125,
+        "mean_min_sdf": 0.9075503945350647
+      },
+      "train_time_s": 60.66800355911255,
+      "lr": 0.0002978351048042389
+    },
+    {
+      "epoch": 1,
+      "train_terms": {
+        "pos": 0.6921528914145061
+      },
+      "val": {
+        "ade": 0.8940762281417847,
+        "fde": 2.081937313079834,
+        "miss_rate": 0.314453125,
+        "collision_rate": 0.197265625,
+        "near_collision_rate": 0.265625,
+        "offroad_rate": 0.048828125,
+        "mean_min_sdf": 0.8643051385879517
+      },
+      "train_time_s": 59.34368896484375,
+      "lr": 0.00029140619846199165
+    },
+    {
+      "epoch": 2,
+      "train_terms": {
+        "pos": 0.5875978951369013
+      },
+      "val": {
+        "ade": 0.7584147453308105,
+        "fde": 1.874671459197998,
+        "miss_rate": 0.302734375,
+        "collision_rate": 0.197265625,
+        "near_collision_rate": 0.2578125,
+        "offroad_rate": 0.037109375,
+        "mean_min_sdf": 0.9263216257095337
+      },
+      "train_time_s": 58.315274477005005,
+      "lr": 0.00028090862003928203
+    },
+    {
+      "epoch": 3,
+      "train_terms": {
+        "pos": 0.5373459414712021
+      },
+      "val": {
+        "ade": 0.757165789604187,
+        "fde": 1.759084939956665,
+        "miss_rate": 0.26953125,
+        "collision_rate": 0.185546875,
+        "near_collision_rate": 0.25390625,
+        "offroad_rate": 0.029296875,
+        "mean_min_sdf": 0.934877872467041
+      },
+      "train_time_s": 58.55365228652954,
+      "lr": 0.00026666133314445404
+    },
+    {
+      "epoch": 4,
+      "train_terms": {
+        "pos": 0.49311968688453944
+      },
+      "val": {
+        "ade": 0.6349189877510071,
+        "fde": 1.5963886976242065,
+        "miss_rate": 0.263671875,
+        "collision_rate": 0.212890625,
+        "near_collision_rate": 0.265625,
+        "offroad_rate": 0.025390625,
+        "mean_min_sdf": 0.966525673866272
+      },
+      "train_time_s": 58.66068434715271,
+      "lr": 0.00024909723438033696
+    },
+    {
+      "epoch": 5,
+      "train_terms": {
+        "pos": 0.47157311160649573
+      },
+      "val": {
+        "ade": 0.7381925582885742,
+        "fde": 1.7406284809112549,
+        "miss_rate": 0.287109375,
+        "collision_rate": 0.205078125,
+        "near_collision_rate": 0.283203125,
+        "offroad_rate": 0.037109375,
+        "mean_min_sdf": 0.9521610736846924
+      },
+      "train_time_s": 58.54109025001526,
+      "lr": 0.00022875000000001394
+    },
+    {
+      "epoch": 6,
+      "train_terms": {
+        "pos": 0.46744759591562407
+      },
+      "val": {
+        "ade": 0.6816061735153198,
+        "fde": 1.5743122100830078,
+        "miss_rate": 0.2421875,
+        "collision_rate": 0.197265625,
+        "near_collision_rate": 0.263671875,
+        "offroad_rate": 0.033203125,
+        "mean_min_sdf": 0.930709958076477
+      },
+      "train_time_s": 58.57299256324768,
+      "lr": 0.00020623787042392907
+    },
+    {
+      "epoch": 7,
+      "train_terms": {
+        "pos": 0.4320753635678973
+      },
+      "val": {
+        "ade": 0.6483596563339233,
+        "fde": 1.5093203783035278,
+        "miss_rate": 0.2265625,
+        "collision_rate": 0.173828125,
+        "near_collision_rate": 0.2578125,
+        "offroad_rate": 0.025390625,
+        "mean_min_sdf": 0.9266247749328613
+      },
+      "train_time_s": 58.36359667778015,
+      "lr": 0.00018224486531756567
+    }
+  ]
+}

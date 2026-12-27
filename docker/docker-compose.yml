@@ -1,0 +1,20 @@
+services:
+  pytorch:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pinn-pytorch:2.4.0-cu121
+    container_name: pinn-pytorch
+    gpus: all
+    ipc: host
+    shm_size: "1g"
+    stdin_open: true
+    tty: true
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MPLBACKEND=Agg
+    volumes:
+      # repository root -> /workspace
+      - ..:/workspace
+    working_dir: /workspace
+    command: ["/bin/bash"]

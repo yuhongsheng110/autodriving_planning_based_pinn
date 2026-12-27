@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Main results on the held-out test split (6,400 scenarios, 3\,s horizon). Kin.\ RMS and latency are only defined for our continuous-time network.}
+\label{tab:main_results}
+\begin{tabular}{lccccccc}
+\toprule
+Method & ADE$\downarrow$ & FDE$\downarrow$ & MR(\%)$\downarrow$ & Coll.\%$\downarrow$ & Near-coll.\%$\downarrow$ & Off-road\%$\downarrow$ & Kin.\ RMS$\downarrow$ \\
+\midrule
+CV & 1.088 & 2.757 & 39.5 & 12.5 & 17.6 & 7.87 & -- \\
+CTRV & 1.025 & 2.658 & 39.9 & 13.9 & 19.2 & 8.14 & -- \\
+Centerline & 1.096 & 2.578 & 38.1 & 11.7 & 17.0 & 0.03 & -- \\
+SRP & 1.051 & 2.624 & 39.6 & 12.2 & 17.4 & 4.17 & -- \\
+Imitation-only & 0.702 & 1.749 & 27.4 & 21.7 & 29.9 & 4.64 & 6.270 \\
+PI-NMP (ours) & 0.684 & 1.697 & 24.6 & 10.3 & 15.4 & 2.31 & 0.155 \\
+Expert (GT) & 0.000 & 0.000 & 0.0 & 9.5 & 14.8 & 2.77 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
